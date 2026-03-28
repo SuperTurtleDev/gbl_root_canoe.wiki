@@ -28,6 +28,11 @@
    ```bash
    fastboot erase efisp
    ```
+   也可以在adb shell su -c下执行
+
+   ```bash
+   adb shell su -c dd if=/dev/zero of=/dev/block/by-name/efisp
+   ```
 
 3. 格式化并清除用户数据：
 
