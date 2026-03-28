@@ -18,7 +18,7 @@
 - 给活跃且诚信的开源分支点一个 Star  
 
 诚信的开源分支:  
-[LSPosed](https://github.com/JingMatrix/LSPosed)
+[JingMatrix/LSPosed](https://github.com/JingMatrix/LSPosed)
 
 ---
 
@@ -42,7 +42,7 @@ To support open source, please vote with your feet:
 - Give a star to open source branches that are active and trustworthy  
 
 open source branches:  
-[LSPosed](https://github.com/JingMatrix/LSPosed)
+[JingMatrix/LSPosed](https://github.com/JingMatrix/LSPosed)
 
 ---
 
