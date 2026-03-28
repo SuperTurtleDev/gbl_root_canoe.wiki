@@ -1,47 +1,61 @@
-# 贡献指南 / Contributing Guide
+# 贡献指南 / Contribution Guide
 
 ---
 
-## 中文版
+## 贡献步骤 / How to Contribute
 
-欢迎任何形式的贡献！请遵循以下步骤参与开发：
-
-1. **Fork** 本仓库
-2. 修改代码，完成你的创作
-3. 提交前请依次执行：
+1. Fork 本仓库（fork the repository）  
+2. 修改代码（make your code changes）  
+3. 提交前运行以下命令保证代码质量：  
    ```bash
    make test
    make clean
-   ```
-4. 提交 **Pull Request**
+   ```  
+4. 提交 Pull Request（PR）
 
 ---
 
-### 版权声明
+## 版权和授权 / Copyright & License
 
-- 你对自己所创作的代码**拥有完整的版权**
-- 贡献的代码将以 **GPL v3 协议**授权并发布
-- 本项目**没有任何 CLA（贡献者许可协议）**，你的权利完全属于你自己
+- 你将拥有你所创作代码的版权  
+- 你同意以 **GPL 协议** 授权并发布你的代码  
+- 本项目**不要求任何 CLA（贡献者许可协议）**
 
 ---
 
-## English Version
+## 署名规则 / Attribution
 
-Contributions of any kind are welcome! Please follow the steps below to participate:
+- 如果你在 issue 中提出了 patch 思路、IDA 分析截图等内容  
+- 你的名字将会被合署入对应的 commit，以示认可
 
-1. **Fork** this repository
-2. Make your changes and complete your work
-3. Before committing, run the following in order:
+---
+
+# Contribution Guide
+
+---
+
+## How to Contribute
+
+1. Fork the repository  
+2. Modify the code  
+3. Before submitting, run the following commands to ensure code quality:  
    ```bash
    make test
    make clean
-   ```
-4. Submit a **Pull Request**
+   ```  
+4. Submit a Pull Request (PR)
 
 ---
 
-### Copyright Notice
+## Copyright & License
 
-- You **retain full copyright** over the code you create
-- All contributed code will be licensed and distributed under the **GPL v3 License**
-- This project has **no CLA (Contributor License Agreement)** — your rights remain entirely your own
+- You will retain the copyright of the code you create  
+- You agree to license and release your code under the **GPL license**  
+- No Contributor License Agreement (CLA) is required
+
+---
+
+## Attribution
+
+- If you provide patch ideas, IDA analysis screenshots, or related contributions in issues  
+- Your name will be co-attributed in the corresponding commit to acknowledge your contribution
