@@ -14,16 +14,17 @@
 
 ## BL 相关 / Bootloader (BL) Related
 
-- 锁定 BL，**不触发数据清除**：
+- 锁定 BL，**触发数据清除**：
 
   ```bash
-  fastboot flashing lock
+  fastboot flashing lock (触发清除，原因未知)
   ```
 
 - 解锁 BL，**不触发数据清除**：
 
   ```bash
   fastboot flashing unlock
+  fastboot flashing unlock_critical
   ```
 
 > 注意：如果 TEE 状态不一致，设备会拒绝下发 data key，从而导致数据无法访问。
@@ -90,7 +91,7 @@
 
 ## Bootloader (BL) Related
 
-- Lock the BL **without data wipe**:
+- Lock the BL **data wipe**:
 
   ```bash
   fastboot flashing lock
@@ -100,6 +101,7 @@
 
   ```bash
   fastboot flashing unlock
+  fastboot flashing unlock_critical
   ```
 
 > Note: If the TEE status is inconsistent, the device will refuse to provide the data key, causing data access failure.
