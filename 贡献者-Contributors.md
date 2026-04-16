@@ -14,7 +14,7 @@ Primary code author, embedded disassembly engine and auto-patcher
 - 完成项目readme  
   Completed the project README  
 - 具体细节优化  
-  Detailed optimizations
+  Detail optimizations
 
 ---
 
