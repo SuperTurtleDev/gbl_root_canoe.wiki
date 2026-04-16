@@ -20,7 +20,7 @@ Primary code author, embedded disassembly engine and auto-patcher
 
 ## wu21-web@github  
 早期构建脚本改进  
-Early build script improvements
+build script improvements
 
 ---
 
