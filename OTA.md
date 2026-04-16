@@ -16,6 +16,12 @@ If the abl avb version changes, this method will cause a **hard brick**.
 **建议 / Recommendation:**  
 - 使用**雹**冻结系统更新 / Use **Hail** to freeze system updates  
 - **非必要 / 主力机器不要更新** (重复4次)  
+- **非必要 / 主力机器不要更新** (重复4次)  
+- **非必要 / 主力机器不要更新** (重复4次)  
+- **非必要 / 主力机器不要更新** (重复4次)  
+  **Do NOT update unless necessary / on a primary device** (repeated 4 times)  
+  **Do NOT update unless necessary / on a primary device** (repeated 4 times)  
+  **Do NOT update unless necessary / on a primary device** (repeated 4 times)  
   **Do NOT update unless necessary / on a primary device** (repeated 4 times)  
 - 如果一定更新，请确保检查 abl 的 anti-rollback 版本，或等待前人测试过  
   If you must update, ensure you check abl's anti-rollback version, or wait for others to have tested it
