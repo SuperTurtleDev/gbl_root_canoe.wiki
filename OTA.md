@@ -47,8 +47,8 @@ The vulnerability is not yet fixed, but given the previous "fuse" incident, it i
 - 也可使用模块 OTA / You can also use the module for OTA
 
 **版本信息 / Version info:**  
-- 最高版本 **702** 未修复，后续未知  
-  Highest version **702** is not fixed, later versions unknown
+- 版本 **761** 修复
+  version **761** is fixed
 
 ---
 
